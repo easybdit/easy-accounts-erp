@@ -2,6 +2,16 @@
 
 All notable changes to EasyAccountsERP are recorded here, newest first. This project doesn't cut version numbers yet, so entries are grouped by the date they landed on `main`. See [`EasyAccountsERP.md`](EasyAccountsERP.md) for the design rationale behind any entry.
 
+## 2026-12-23
+
+### Changed
+
+- **Security updates**: Laravel 13.32 → 13.49, Guzzle 8.2 → 8.8.1 (psr7 3.7, promises 3.2), league/commonmark 2.11.1, masterminds/html5 2.13, Carbon 3.16.1, phpdotenv 5.8.1 and Symfony 8.2 components; `composer audit` is clean.
+
+### Removed
+
+- `muradbdinfo/laravelai`: never used by the app, and its GitHub repo has moved, so `composer install` failed on a fresh server (404 on the package download).
+
 ## 2026-09-25
 
 ### Added

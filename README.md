@@ -54,6 +54,10 @@ Several features run on Laravel's scheduler (see `routes/console.php` for the fu
 
 Locally, `php artisan schedule:work` runs it in the foreground for testing.
 
+## Production
+
+Live at https://accounts.easyiterp.com (`/var/www/easy-accounts-erp`, PHP 8.5-FPM, MariaDB). A production install seeds only `Security\PermissionSeeder`, `Security\RoleSeeder`, `Accounting\ChartOfAccountsSeeder_old` and `Tax\TaxRateSeeder` — never the full `DatabaseSeeder`, which adds demo data and `password` logins. The scheduler runs from `www-data`'s crontab. Mail goes to the log until a real mailer is configured.
+
 ## Running Tests
 
 ```bash
